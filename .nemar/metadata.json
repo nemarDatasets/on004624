@@ -2,6 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intracranial recordings using BCI2000 and the CorTec BrainInterchange",
+  "description": "Intracranial EEG recordings acquired with the CorTec BrainInterchange implantable device and BCI2000 software, supporting an ecosystem of technology and protocols for adaptive neuromodulation research in humans. The dataset is organized in BIDS format and includes electrode location information for participants.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,6 +18,26 @@
     "G.A. Worrell": {},
     "K. J. Miller": {}
   },
+  "keywords": [
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "neuromodulation"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "BCI2000"
+    },
+    {
+      "term": "CorTec BrainInterchange"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds004624.v2.0.0",
@@ -40,10 +61,10 @@
       "award_number": "U01NS128612"
     }
   ],
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "19.31 GB (65063 files)"
   ],
@@ -56,29 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "This dataset contains intracranial recordings acquired with the CorTec BrainInterchange implantable device and the BCI2000 software platform. It supports the development of an ecosystem of technology and protocols for adaptive neuromodulation research in humans. The data are organized in BIDS format with iEEG as the modality.",
-  "keywords": [
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "neuromodulation"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "BCI2000"
-    },
-    {
-      "term": "CorTec BrainInterchange"
-    },
-    {
-      "term": "adaptive stimulation"
-    }
-  ],
-  "source_hash": "2977c4f8e793a0987721a8bad4bb55f1bac093544dde1ea667e1757ecc9ec505"
+  "source_hash": "3e395bdf55d65f4709dc88d87e5cb44f527a9072cf64deec6c3377c115fb050b"
 }
